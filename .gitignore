@@ -1,0 +1,7 @@
+stems/
+__pycache__/
+*.mp3
+*.wav
+*.flac
+*.ckpt
+*.pth
